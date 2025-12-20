@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="../_ASSETS/casestudies_banner.png" alt="Case Studies Banner" width="100%">
+</div>
+
 # 📊 Case Studies (Vaka Analizleri)
 
 AI'nın gerçek mutfak senaryolarındaki etkisi.

@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="../_ASSETS/sustainability_banner.png" alt="Sustainability Banner" width="100%">
+</div>
+
 # ♻️ Sürdürülebilirlik & Atıksız Mutfak
 
 Yapay zeka kullanarak mutfak operasyonlarını daha yeşil ve verimli hale getirin.

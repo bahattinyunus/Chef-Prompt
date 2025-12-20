@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="../_ASSETS/visualdesign_banner.png" alt="Visual Design Banner" width="100%">
+</div>
+
 # 🎨 Görsel Tasarım & Sunum
 
 Yemeğin lezzeti kadar görünümü de bir sanattır. AI araçlarını bir dijital eskiz defteri olarak kullanın.

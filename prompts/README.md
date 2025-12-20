@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="../_ASSETS/prompts_banner.png" alt="Prompts Banner" width="100%">
+</div>
+
 # 🧠 Gastronomi Prompt Mühendisliği
 
 Bu bölüm, mutfakta yaratıcılığı ve verimliliği artırmak için özel olarak tasarlanmış AI istemlerini (prompt) içerir.
@@ -10,6 +14,13 @@ Bu bölüm, mutfakta yaratıcılığı ve verimliliği artırmak için özel ola
 ### 2. Malzeme Odaklı İnovasyon
 > "Elimde [Malzeme] var. Bu malzemenin alışılagelmişin dışında 3 farklı doku (ör: jel, kıtır, köpük) versiyonunu nasıl yapabilirim? Teknikleri ve moleküler gastronomi ekipman gereksinimlerini detaylandır."
 
+### 3. Chain of Thought (Düşünce Zinciri) Reçete Analizi
+> "Yeni bir [Yemek] tasarlıyoruz. Adım adım düşünelim:
+> 1. Ana proteinimiz [Protein] için en ideal pişirme tekniği nedir ve neden?
+> 2. Bu proteinin asiditesini ve yağ oranını dengeleyecek 2 adet yan garnitür seç.
+> 3. Tabağa 'crunch' (kıtır) ve 'umami' derinliği katacak bir sos ve bir dekor bileşeni ekle.
+> 4. Tüm bu bileşenlerin tek bir lokmada nasıl bir duyusal deneyim yaratacağını analiz et ve son reçeteyi porsiyon başına gramajlarla yaz."
+
 ## 🍷 Eşleşme (Pairing) Asistanı
 
 ### Şarap ve Yemek Uyumu
@@ -17,3 +28,9 @@ Bu bölüm, mutfakta yaratıcılığı ve verimliliği artırmak için özel ola
 
 ### Aromatik Profilleme
 > "Kuzukulağı ve rezene ile en iyi uyum sağlayan proteinler ve baharatlar nelerdir? Aroma ağacı yaklaşımıyla 5 farklı kombinasyon öner."
+
+## 📈 Operasyonel & Maliyet Promptları
+
+### Reçete Maliyet Analizi & Optimizasyon
+> "Aşağıdaki içerik listesine ve birim fiyatlara sahip reçetenin porsiyon maliyetini hesapla. Toplam maliyeti %15 düşürmek için lezzetten ödün vermeden hangi malzemeleri alternatifleriyle değiştirebiliriz öner: [İçerik Listesi ve Fiyatlar]"
+
