@@ -1,0 +1,10 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# Workspace
+.vscode/
+.idea/
+
+# Artifacts
+_ASSETS/*.tmp
