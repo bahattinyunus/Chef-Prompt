@@ -24,5 +24,20 @@ Modern bir şefin elinin altında olması gereken temel teknik veriler.
 - **Agar-Agar**: 2g - 10g / 1L Sıvı (Jelleşme sertliğine göre)
 - **Xanthan Gum**: %0.1 - %0.5 (Kıvam artırmak için)
 
+## 👃 Aroma Eşleşme Matrisi (Aroma Pairing Matrix)
+
+| Malzeme | Uyumlu Aroma 1 | Uyumlu Aroma 2 | Not |
+| :--- | :--- | :--- | :--- |
+| **Çikolata** | Mavi Peynir | Reyhan | Beklenmedik yüksek moleküler uyum. |
+| **Kahve** | Sarımsak | Tarçın | Tuzlu yemeklerde derinlik katar. |
+| **Domates** | Çilek | Vanilya | Shrub ve soslarda asidite dengeler. |
+| **Mantar** | Kayısı | Kekik | Meyvemsi notalar umamiyi öne çıkarır. |
+
+## 🧬 Doku Dönüşüm Protokolleri (Texture Transformation)
+
+1.  **Köpükleme (Foaming)**: Soya Lesitini (%0.5) kullanarak aromalı sıvıları stabil havaya dönüştürün.
+2.  **Kriyojenik Doku**: Sıvı azotla dondurulmuş krema "incilerin" (-196°C) anlık ağızda erime etkisi yaratması.
+3.  **Jelleşme (Fluid Gel)**: Agar ile set edilen jelin blend edilerek akışkan ama stabil bir sos dokusuna (fluid gel) dönüşmesi.
+
 ---
 *Not: Tüm veriler genel referans amaçlıdır. Gıda güvenliği standartlarına uyunuz.*

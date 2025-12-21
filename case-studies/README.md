@@ -19,3 +19,8 @@ AI'nın gerçek mutfak senaryolarındaki etkisi.
 **Çözüm**: Mutfak kameraları ve AI görüntü işleme ile soğuk zincir ve hijyen takibi.
 **Sonuç**: Denetim başarı oranı %100'e çıktı, riskler minimize edildi.
 
+## 🥩 Senaryo 4: Alternatif Proteinler için Aroma Haritalama
+**Sorun**: Bitki bazlı et alternatiflerinin "metalik" veya "istenmeyen" tat profilleri.
+**Çözüm**: AI aroma eşleşme algoritmaları ile bezelye proteini ve mantar miselyumu için özel baharat karışımları tasarlandı.
+**Sonuç**: Tat panellerinde hayvansal ete %95 benzerlik skoru yakalandı.
+
