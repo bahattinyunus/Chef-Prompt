@@ -1,93 +1,66 @@
-<div align="center">
-  <img src="./_ASSETS/hero_banner.png" alt="Chef-Prompt Hero Banner" width="100%">
+﻿<div align="center">
+  <img src="./_ASSETS/zenith_hero_banner.png" alt="Chef-Prompt Zenith" width="100%">
 
-  # 👨‍🍳 Chef-Prompt: Gastronomi & Yapay Zeka Merkezi
+  # 🌌 Chef-Prompt: Mutfak Rönesansı
 
-  [![Version](https://img.shields.io/badge/Version-1.1.0-gold?style=for-the-badge&logo=probot)](https://github.com/bahattinyunus/Chef-Prompt)
-  [![Status](https://img.shields.io/badge/Status-Operational-emerald?style=for-the-badge&logo=checkmarx)](https://github.com/bahattinyunus/Chef-Prompt)
-  [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge&logo=opensourceinitiative)](./LICENSE)
-  [![AI-Powered](https://img.shields.io/badge/AI--Powered-Ready-turquoise?style=for-the-badge&logo=openai)](https://openai.com)
+  [![AI: Masterpiece](https://img.shields.io/badge/AI-Masterpiece-gold.svg?style=for-the-badge)](https://github.com/bahattinyunus/Chef-Prompt)
+  [![Status: Elite](https://img.shields.io/badge/Status-Elite-blue.svg?style=for-the-badge)](./VISION_2025.md)
+  [![Sensory: Active](https://img.shields.io/badge/Sensory-Active-orange.svg?style=for-the-badge)](./src/sensory_visualizer.py)
 
-  <p align="center">
-    <strong>Geleneksel mutfak sanatlarını yapay zeka ile buluşturan, modern şefler için tasarlanmış dijital bir mutfak asistanı ve bilgi kütüphanesi.</strong>
-  </p>
+  **"Gelecek sadece tadılmaz; verilerle tasarlanır ve zeka ile servis edilir."**
 </div>
-
-<hr>
-
-## � Gastronomi & AI Ekosistemi
-
-Modern gastronomi artık sadece malzeme ve teknikten ibaret değil; bir **veri yönetimi** sanatı haline geldi. **Chef-Prompt**, şeflerin bu yeni dijital çağda yaratıcılıklarını maksimize etmeleri için gereken köprüyü kurar.
-
-> "Geleceğin mutfağında AI, bir bıçak kadar temel bir araçtır." — *Chef-Prompt Manifestosu*
-
-### Neden AI?
-- **Sınırsız Yaratıcılık**: İnsan zihninin bazen göremediği atomik düzeydeki malzeme eşleşmelerini analiz eder.
-- **Hassas Operasyon**: Maliyet, envanter ve zaman yönetiminde hata payını minimize eder.
-- **Sürdürülebilirlik**: Atık verilerini işleyerek gezegenimiz için daha etik mutfaklar tasarlar.
-
-<hr>
-
-## 🔬 Flavor AI Prensipleri (Metodoloji)
-
-Bu depodaki tüm promptlar ve araçlar, **Flavor AI** prensiplerine göre optimize edilmiştir:
-
-1.  **Doku & Aroma Analizi**: Malzemelerin sadece tadına değil, kimyasal doku yapılarına ve aromatik profillerine odaklanılır.
-2.  **Chain of Thought (CoT)**: AI'ya "Hadi bir yemek yap" demek yerine, mutfak mantığını adım adım (protein -> teknik -> garnitür -> sos) takip ettiren bir yapı kullanılır.
-3.  **Kapsamlı Bağlam (Context)**: Bölgesel mutfak kültürleri, mevsimsellik ve teknik ekipman bilgisi promptlara derinlemesine entegre edilmiştir.
-
-<hr>
-
-## 🏰 Komuta Merkezi (Command Center)
-
-| Bölüm | Değer Önerisi (Value Prop) | Erişim |
-| :--- | :--- | :--- |
-| **🧠 Prompts** | Michelin standartlarında füzyon ve moleküler gastronomi şablonları. | [Göz At](./prompts/) |
-| **🧪 Food-Tech** | Mutfak operasyonlarını dijitalleştiren API ve donanım rehberi. | [Keşfet](./food-tech/) |
-| **♻️ Sustainability** | Karbon ayak izini düşüren ve sıfır atık hedefleyen AI stratejileri. | [İncele](./sustainability/) |
-| **🎨 Visual Design** | Midjourney ile sanatsal tabaklama ve menü psikolojisi. | [Görüntüle](./visual-design/) |
-| **📊 Case Studies** | Teoriden pratiğe: Gerçek dünyadaki AI başarı hikayeleri. | [Analiz Et](./case-studies/) |
-| **🐍 Tools** | Reçete maliyetini ve optimizasyonunu hesaplayan Python betikleri. | [Çalıştır](./src/) |
-| **📚 Reference** | Dönüşüm tabloları, temperatürler ve oranlar için hızlı erişim. | [Oku](./_REFERENCE/) |
-
-### Dijital Mutfak İş Akışı (Workflow)
-
-```mermaid
-graph TD
-    A["Fikir & Mevsimsel Giriş"] --> B{"Flavor AI Analizi"}
-    B --> C["Teknik Seçimi (Sous-Vide, Grill, vb.)"]
-    B --> D["Maliyet & Envanter Kontrolü"]
-    C --> E["Plating Vizyonu (Midjourney)"]
-    D --> E
-    E --> F["Prototip Denemesi & Tadım"]
-    F --> G["Veri Geri Bildirimi & Reçete Sabitleme"]
-    G --> A
-```
-
-<hr>
-
-## 🛠️ Geliştirici Deneyimi (DX)
-
-Chef-Prompt, şeflerin yanı sıra **food-tech geliştiricileri** için de tasarlanmıştır.
-
-- **Python Betikleri**: `src/` klasöründeki araçlar, büyük ölçekli mutfak veri setlerini işlemek için temel oluşturur.
-- **Şablonlar**: `_TEMPLATES/` klasörüyle kendi prompt kütüphanenizi standartlara uygun büyütebilirsiniz.
-
-## 🗺️ Yol Haritası (Roadmap)
-
-- [x] **Faz 1**: Altyapı ve Temel Dokümantasyon
-- [x] **Faz 2**: Görsel Kimlik ve İçerik Derinleştirme
-- [x] **Faz 3**: Operasyonel Araçlar ve Referans Sistemi
-- [x] **Faz 4**: Derinlemesine İçerik ve Ekosistem Genişletme
-- [ ] **Faz 5**: Topluluk Tabanlı Reçete Paylaşım Portalı (Coming Soon)
-- [ ] **Faz 6**: Mobil Uyumlu 'Smart Chef' Arayüzü
-
-## 🤝 Katkı & Topluluk
-
-Geleceğin mutfağını beraber inşa edelim. Detaylar için [Katkıda Bulunma Rehberi](./CONTRIBUTING.md) ve [Davranış Kuralları](./CODE_OF_CONDUCT.md) sayfalarını ziyaret edin.
 
 ---
 
-<p align="center">
-  Built with ☕ and AI by <strong>Bahattin Yunus</strong>
-</p>
+## 🖼️ Masterpiece Galeri
+
+Bu depo, gastronominin görsel ve teknik sınırlarını zorlayan bir sanat galerisi gibi kurgulanmıştır.
+
+````carousel
+![Molecular Macro Art](./_ASSETS/molecular_macro_art.png)
+<!-- slide -->
+![Flavor Network](./_ASSETS/flavor_network_art.png)
+<!-- slide -->
+![Sustainability Zenith](./_ASSETS/zenith_hero_banner.png)
+````
+
+---
+
+## 📖 Mutfak Rönesansı'na Hoş Geldiniz
+
+Chef-Prompt, klasik mutfak disiplinlerini, 2025'in "Hassas Gastronomi" (Precision Gastronomy) vizyonuyla birleştiren devrimsel bir platformdur. Burada şefler sadece yemek yapmaz; **duyusal deneyim mühendisliği** yaparlar.
+
+### 🏛️ Nexus Command Center
+| Katman | Vizyon | Anahtar |
+| :--- | :--- | :--- |
+| **🧠 Deep Intelligence** | Hibrit AI-Human yaratıcılık protokolleri. | [Zekaya Bağlan](./prompts/) |
+| **🧪 Lab Tech** | Moleküler simülasyon ve lezzet haritalama. | [Laboratuvara Gir](./food-tech/) |
+| **♻️ Eco-Zenith** | Gezegeni koruyan, verimli mutfak operasyonları. | [Sürdürülebilirliği Ölç](./src/sustainability_scorer.py) |
+| **📊 Analytics** | Başarı hikayeleri ve bio-digital vakalar. | [Dehayı İncele](./case-studies/) |
+
+---
+
+## 💻 Interaktif Masterpiece Araçları
+
+Depoyu sadece okumayın, Terminal'de geleceği deneyimleyin:
+
+*   **[Sensory Visualizer](./src/sensory_visualizer.py)**: `python src/sensory_visualizer.py` - Sinematik duyusal haritalama simülatörü.
+*   **[Flavor Mapper API](./src/flavor_mapper_api.py)**: Moleküler eşleşme derinliği.
+*   **[Menu AI Consultant](./src/menu_ai_consultant.py)**: Kişiselleştirilmiş menü tasarımı.
+
+---
+
+## 🗺️ Gelecek Vizyon (2025-2026)
+
+> [!IMPORTANT]
+> Chef-Prompt, 2026 yılı itibarıyla tamamen otonom mutfak asistanı API'ları ile entegre bir "Gastronomi İşletim Sistemi" olmayı hedeflemektedir.
+
+- [x] **Faz 1-5**: Temel, Operasyon, Zirve & ESG.
+- [x] **Faz 6**: **Visual WoW** - Estetik Mükemmellik & Galeri.
+- [ ] **Faz 7**: Progressive Web App & Topluluk Veri Havuzu (Nexus).
+
+---
+
+<div align="center">
+  <sub>Curated for the Elite Chefs of the AI Era by <strong>Bahattin Yunus</strong></sub>
+</div>
