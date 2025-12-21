@@ -34,3 +34,13 @@ Bu bölüm, mutfakta yaratıcılığı ve verimliliği artırmak için özel ola
 ### Reçete Maliyet Analizi & Optimizasyon
 > "Aşağıdaki içerik listesine ve birim fiyatlara sahip reçetenin porsiyon maliyetini hesapla. Toplam maliyeti %15 düşürmek için lezzetten ödün vermeden hangi malzemeleri alternatifleriyle değiştirebiliriz öner: [İçerik Listesi ve Fiyatlar]"
 
+---
+
+## 💼 Operasyonel Lojistik & Planlama
+
+### 1. Tahminleme Odaklı Sipariş (Predictive Ordering)
+> "Geçtiğimiz 4 haftanın POS verilerine göre [Yemek X] satışları %20 artış gösteriyor. Mevcut stok seviyem [Stok] iken, önümüzdeki hafta için minimum ve maksimum sipariş miktarlarını lojistik riskleri göze alarak hesapla."
+
+### 2. Personel Verimlilik Analizi
+> "Cuma akşamları ortalama [X] kapak (misafir) ağırlıyoruz. Mutfakta [Y] personel var. Servis hızını %10 artırmak için istasyon dağılımını (Prep, Sote, Tabaklama) nasıl revize etmeliyiz? İş akış şeması oluştur."
+
