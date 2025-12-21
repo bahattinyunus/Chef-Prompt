@@ -56,10 +56,37 @@ Bu bölüm, mutfakta yaratıcılığı ve verimliliği artırmak için özel ola
 
 ---
 
-## 🤖 Interaktif AI-Şef Diyalogları (NEW)
+## 🤖 Interaktif AI-Şef Diyalogları
 
 ### 1. Kreatif Sparring Partner Protokolü
 > "Seninle bir menü üzerinde beyin fırtınası yapacağız. Ben sana bir ana malzeme vereceğim, sen bana o malzeme ile yapılmış 3 zıt (kontrast) teknik öner. Ben birini seçtiğimde, o tekniğe uygun aromatik profilleri eşleştireceğiz. İlk malzeme: [Malzeme]"
 
 ### 2. Doku Mühendisliği (Texture Engineering)
 > "Bir [Malzeme] komponentini 'akışkan merkezli, kıtır kabuklu' bir yapıya dönüştürmek için gereken moleküler adımları ve hidrokolloid (ör: agar-agar, kalsiyum laktat) oranlarını hesapla. Hangi sıcaklıkta yapının bozulacağını belirt."
+
+---
+
+## 🏢 Mutfak Yönetimi & Operasyonel AI
+
+### 1. Vardiya & Personel Optimizasyonu
+> "Mutfak ekibimde 8 kişi var. Cuma günü beklenen 120 kişilik tadım menüsü servisi için istasyon dağılımını (Soğuk, Sıcak, Pastane, Tabaklama) en verimli hale getir. Hazırlık (Prep) sürelerini ve servis sırasındaki potansiyel darboğazları analiz et."
+
+### 2. Tedarik Zinciri & Maliyet Müzakeresi
+> "Aşağıdaki ürün listesi için 3 farklı tedarikçiden gelen teklifleri karşılaştır. Birim fiyat, vade ve kalite skoru baz alındığında en karlı seçeneği belirle. Tedarikçiden %5 ek indirim istemek için profesyonel bir müzakere metni taslağı oluştur: [Ürün Listesi]"
+
+---
+
+## 📢 Gastronomi Pazarlaması & Storytelling
+
+### 1. AI Destekli Menü Copywriting
+> "[Yemek İsmi] için Michelin rehberine uygun, duyusal derinliği olan, malzemenin hikayesine ve şefin tekniğine odaklanan 3 farklı menü açıklaması yaz. Tonu: Zarif, provokatif ve merak uyandırıcı olsun."
+
+### 2. Sosyal Medya İçerik Stratejisi
+> "Yeni 'Modern Anadolu' menümüzü Instagram'da tanıtmak için 7 günlük bir içerik planı oluştur. Reels senaryoları, görsel kompozisyon önerileri ve gastronomi meraklılarını hedefleyen stratejik hashtag setleri ekle."
+
+---
+
+## 🎓 Personel Eğitimi & Onboarding
+
+### 1. Dijital Eğitmen Protokolü
+> "Yeni başlayan bir komiye 'Sous-Vide' tekniğinin temel prensiplerini, güvenlik kurallarını ve en sık yapılan 5 hatayı anlatan bir eğitim modülü hazırla. Sonunda bir kısa sınav (quiz) ekle."

@@ -19,5 +19,34 @@ Yemeğin lezzeti kadar görünümü de bir sanattır. AI araçlarını bir dijit
 *   **Negatif Alan**: Tabağın etrafında boşluk bırakarak izleyicinin odağını ana bileşene yöneltin.
 *   **Altın Oran**: Sos damlalarını ve süslemeleri Fibonacci dizisine uygun yerleştirerek doğal bir estetik yakalayın.
 
-## 📜 Menü Tasarımı
-DALL-E veya Canva Magic Design kullanarak, menünüzün font, renk ve yerleşim planını psikolojik pazarlama tekniklerine göre optimize edin.
+---
+
+## 🎨 Midjourney Tabaklama Masterclass (Advanced)
+
+Profesyonel bir sunum için fizik ve malzeme bazlı prompt yazımı:
+
+### 1. Tabak Materyal Fiziği
+- **Marble (Mermer)**: "Soft subsurface scattering on white Carrara marble plate."
+- **Ceramic (Seramik)**: "Hand-crafted rustic stoneware with matte glaze and subtle grain."
+- **Wooden (Ahşap)**: "Dark walnut wood texture with organic oil finish, warm reflections."
+
+### 2. Işık Katmanları (Lighting Layers)
+- **Top-Down**: "Global illumination, soft shadows, magazine photography style."
+- **Backlit (Ters Işık)**: "Backlighting to highlight steam and translucent textures of [Malzeme]."
+- **Rim Light**: "Sharp contour lighting to define the edges of molecular foams."
+
+---
+
+## 🧠 Renk Psikolojisi & İştah Yönetimi
+
+Tabaklamada kullanılan renklerin misafir üzerindeki nörolojik etkisi:
+
+*   **🔴 Kırmızı/Turuncu**: Metabolizmayı hızlandırır, iştahı ve heyecanı artırır.
+*   **🌿 Yeşil**: Tazelik, sağlık ve doğallık algısı yaratır.
+*   **🟦 Mavi**: Doğada az bulunan bir renk olduğu için iştah bastırıcı etkisi olabilir; dikkatli kullanılmalıdır (ör: deniz mahsulleri için soğuk bir doku olarak).
+*   **🟤 Toprak Tonları**: Güven, samimiyet ve geleneksel bağları güçlendirir.
+
+---
+
+## 📜 Menü Psikolojisi & Tasarım
+DALL-E veya Canva Magic Design kullanarak, menünüzün font, renk ve yerleşim planını psikolojik pazarlama tekniklerine göre optimize edin. Özellikle "Gaze Tracking" (Göz İzleme) verilerine göre en karlı ürünleri menünün sağ üst köşesine yerleştirin.

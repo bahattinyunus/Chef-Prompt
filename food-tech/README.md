@@ -45,5 +45,25 @@ Geleceğin mutfağı, fiziksel ve dijitalin kusursuz birleşimidir.
 - **Otomatik Tartım Sistemleri**: Atık kutularına entegre edilen ve atılan malzemenin türünü/ağırlığını AI kamera ile saptayan sistemler (ör: Winnow).
 - **Hassas Robotik Kollar**: Tekrarlayan görevler (garnitür yerleştirme, sos damlatma) için AI destekli vizyon sistemleri.
 
+---
+
+## 💻 Yazılım Ekosistemi (Software Stack)
+
+| Yazılım Tipi | Önerilen Çözüm | AI Yeteneği |
+| :--- | :--- | :--- |
+| **POS & Sipariş** | [Toast](https://pos.toasttab.com/) | Satış tahmini ve dinamik fiyatlandırma. |
+| **Envanter Yönetimi** | [MarketMan](https://www.marketman.com/) | Otomatik sipariş ve reçete maliyet takibi. |
+| **Mutfak Analitiği** | [Galley](https://www.galleysolutions.com/) | Malzeme kullanım verimliliği ve menü mühendisliği. |
+
+---
+
+## ☁️ Bulut Entegrasyon Rehberi (Step-by-Step)
+
+Yerel Python betiklerinizi (`src/`) profesyonel bir bulut veri tabanına nasıl bağlarsınız?
+
+1.  **API Anahtarlarını Alın**: POS sisteminizden (örn. Toast) API erişim anahtarlarını isteyin.
+2.  **Veri Gönderimi**: `requests` kütüphanesini kullanarak günlük raporlarınızı otomatik olarak buluta push edin.
+3.  **Hata Yönetimi**: Bağlantı koptuğunda verilerin yerelde saklanıp (cache), bağlantı geldiğinde senkronize edilmesi için `retry` mekanizması kurun.
+
 ## 🧬 Moleküler Simülasyon
 AI, moleküler düzeyde malzeme etkileşimlerini simüle ederek yeni doku kombinasyonları keşfetmenize yardımcı olur. Örneğin, bitki bazlı proteinlerin ısı altındaki davranışını tahmin ederek "mükemmel doku"yu oluşturmak artık matematiksel bir süreçtir.

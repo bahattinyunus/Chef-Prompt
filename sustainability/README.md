@@ -25,3 +25,20 @@ Geleneksel mutfaklarda atığın %30'u yanlış planlamadan kaynaklanır. AI mod
 *   **Yaratıcı Yan Ürün Dönüşümü**: AI destekli fermente teknikleri ile "atık" malzemelerden umami bombaları yaratma.
 *   **Enerji Profilleme**: Mutfak ekipmanlarının kullanım saatlerini AI ile optimize ederek karbon ayak izini %20 azaltma.
 
+---
+
+## 🏢 Kurumsal Ölçekleme Rehberi (Scaling Guide)
+
+Bireysel mutfaktan büyük otel zincirlerine sürdürülebilirlik nasıl ölçeklenir?
+
+1.  **Veri Standardizasyonu**: Tüm şubelerdeki atık verilerini ortak bir `src/sustainability_scorer.py` altyapısında toplayın.
+2.  **Kıyaslama (Benchmarking)**: En verimli şubenin stratejilerini AI ile analiz ederek diğer şubelere 'Best Practice' olarak yayınlayın.
+3.  **Tedarikçi Karnesi**: ESG puanı düşük tedarikçileri filtreleyerek daha yeşil bir tedarik zinciri oluşturun.
+
+---
+
+## ⚡ Enerji Optimizasyonu & Karbon Ayak İzi
+
+### 🔌 AI Akıllı Mutfak Kontrolü
+> "Mutfaktaki tüm cihazların (fırınlar, bulaşık makineleri, soğutucular) saatlik enerji tüketim verilerini analiz et. Elektrik birim fiyatının düşük olduğu saatlere hangi hazırlık (prep) işlemlerini kaydırabileceğimizi önererek enerji maliyetini %15 düşür."
+

@@ -49,3 +49,18 @@ AI'nın gerçek mutfak senaryolarındaki etkisi.
 **Çözüm**: Yemeğin yanında çalınan yüksek frekanslı ses armonileriyle beyindeki tatlılık algısını %15 artıran AI-Ses tasarımı.
 **Sonuç**: Şeker oranı %20 azaldığı halde tat panellerinde aynı lezzet eşiği korundu.
 
+## 🏛️ Senaryo 10: Antik Reçete Restorasyonu (Heritage AI)
+**Sorun**: 18. yüzyıldan kalma, ölçü birimleri ve malzemeleri günümüzde bulunmayan bir saray yemeğinin modern mutfağa uyarlanması.
+**Çözüm**: "Historical Ingredient Mapping" AI modeli ile eski malzemelerin modern karşılıklarının ve dokusal benzerlerinin analiz edilmesi.
+**Sonuç**: Orijinal lezzet profiline %95 sadık kalınarak, modern ekipmanlarla (Sous-vide, Pacojet) üretilebilir standart reçete oluşturuldu.
+
+## 🏪 Senaryo 11: Dark Kitchen Optimizasyonu
+**Sorun**: Paket servis odaklı bir mutfakta, yemeğin teslimat süresi boyunca dokusunun (çıtırlık, ısı) %40 oranında bozulması.
+**Çözüm**: "Thermal & Texture Decay" AI simülasyonu ile paketleme malzemesi ve reçete nem oranının optimize edilmesi.
+**Sonuç**: Teslimat sonrası müşteri memnuniyeti %55 arttı; ürünlerin "tazelik ömrü" 15 dakika uzatıldı.
+
+## 🧬 Senaryo 12: Precision Gastronomy (DNA Menü)
+**Sorun**: Kronik rahatsızlıkları olan misafirler için hem gastronomik değeri yüksek hem de %100 güvenli menü tasarımı.
+**Çözüm**: Misafirin biyometrik verilerini (alerjen, enzim eksikliği) anlık işleyen ve mutfak ekranına "kişiselleştirilmiş modifikasyon" olarak düşüren AI sistemi.
+**Sonuç**: Sıfır hata ile servis; "Health-Conscious Fine Dining" segmentinde pazar liderliği sağlandı.
+

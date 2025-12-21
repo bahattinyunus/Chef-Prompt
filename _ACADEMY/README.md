@@ -15,9 +15,9 @@ Chef-Prompt Academy, şeflerin dijital dönüşüm yolculuğunda onlara rehberli
 ## 🎓 Öğrenme Yolları
 
 ### 1. Temel Seviye (Level: Sous-Chef AI)
-- Prompt mühendisliğine giriş.
-- Temel reçete optimizasyonu.
-- Dijital envanter takibi.
+- [Ders 1: Mutfakta AI Temelleri](./LESSON_01.md)
+- [Ders 2: İleri Düzey Prompt Mühendisliği](./LESSON_02.md)
+- [Ders 3: AI ile Görsel Tabaklama (Midjourney)](./LESSON_03.md)
 
 ### 2. İleri Seviye (Level: Creative Director AI)
 - Moleküler aroma haritalama.
