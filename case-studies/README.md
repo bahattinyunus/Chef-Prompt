@@ -24,3 +24,8 @@ AI'nın gerçek mutfak senaryolarındaki etkisi.
 **Çözüm**: AI aroma eşleşme algoritmaları ile bezelye proteini ve mantar miselyumu için özel baharat karışımları tasarlandı.
 **Sonuç**: Tat panellerinde hayvansal ete %95 benzerlik skoru yakalandı.
 
+## 🧪 Senaryo 5: AI Destekli Umami Kalibrasyonu
+**Sorun**: Bitki bazlı dashi ve brotlarda derinlik (umami) eksikliği.
+**Çözüm**: Mantar çeşitleri ve deniz yosunu ekstraktları arasındaki glutamat sinerjisini AI ile optimize eden yeni bir "Umami-Base" formülü geliştirildi.
+**Sonuç**: Geleneksel kemik suyuna eşdeğer duyusal derinlik sağlandı, üretim maliyeti %20 düştü.
+

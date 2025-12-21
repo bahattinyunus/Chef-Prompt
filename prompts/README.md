@@ -44,3 +44,13 @@ Bu bölüm, mutfakta yaratıcılığı ve verimliliği artırmak için özel ola
 ### 2. Personel Verimlilik Analizi
 > "Cuma akşamları ortalama [X] kapak (misafir) ağırlıyoruz. Mutfakta [Y] personel var. Servis hızını %10 artırmak için istasyon dağılımını (Prep, Sote, Tabaklama) nasıl revize etmeliyiz? İş akış şeması oluştur."
 
+---
+
+## 🎭 Çok Duyulu (Multisensory) Deneyim Tasarımı (NEW)
+
+### 1. Görsel & İşitsel Senkronizasyon
+> "Deniz mahsulleri temalı bir tadım menüsü için 'okyanus' hissini pekiştirecek bir tabaklama tasarımı yap. Tabağa QR kod ile entegre edilecek 30 saniyelik bir ortam sesi (soundscape) önerisi ekle. Görsel ve işitsel uyaranlar lezzet algısını nasıl değiştirecek analiz et."
+
+### 2. Olfaktif (Koku) Tasarımı
+> "Yemek masaya geldiğinde salınacak aromatik bir duman tasarımı yap. Kurutulmuş limon otu ve biberiye dumanının, ana malzemedeki [Malzeme] asiditesini nasıl vurgulayacağını bilimsel olarak açıkla. Uygulama aşamalarını yaz."
+
