@@ -29,3 +29,8 @@ AI'nın gerçek mutfak senaryolarındaki etkisi.
 **Çözüm**: Mantar çeşitleri ve deniz yosunu ekstraktları arasındaki glutamat sinerjisini AI ile optimize eden yeni bir "Umami-Base" formülü geliştirildi.
 **Sonuç**: Geleneksel kemik suyuna eşdeğer duyusal derinlik sağlandı, üretim maliyeti %20 düştü.
 
+## 🧬 Senaryo 6: Bio-Digital Gastronomy (DNA-Based Menus)
+**Sorun**: Kitlesel menülerin bireysel biyolojik intolerans ve besin ihtiyaçlarını karşılayamaması.
+**Çözüm**: Giyilebilir teknoloji verileri ve kullanıcı DNA profilleri ile entegre çalışan AI menü jeneratörü.
+**Sonuç**: Kişiye özel "precision nutrition" (hassas beslenme) tabağı %99 doğrulukla oluşturuldu; inflamatuar tepkiler %30 azaldı.
+
