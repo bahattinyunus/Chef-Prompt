@@ -2,34 +2,44 @@ import json
 
 def calculate_recipe_cost(ingredients):
     """
-    Basit bir reçete maliyet hesaplayıcı.
+    Gelişmiş reçete maliyet hesaplayıcı.
     
-    ingredients: list of dicts [{'name': 'Un', 'price_per_kg': 20, 'amount_kg': 0.5}, ...]
+    ingredients: list of dicts [{'name': 'Un', 'price_per_unit': 20, 'amount': 0.5, 'unit': 'kg'}, ...]
     """
     total_cost = 0
-    print("\n--- Reçete Maliyet Analizi (Chef-Prompt) ---")
+    print("\n" + "="*50)
+    print("      CHEF-PROMPT REÇETE MALİYET ANALİZ RAPORU")
+    print("="*50)
+    print(f"{'Malzeme':<20} | {'Miktar':<10} | {'Birim Fiyat':<10} | {'Maliyet':<10}")
+    print("-" * 55)
+
     for item in ingredients:
-        cost = item['price_per_kg'] * item['amount_kg']
+        cost = item['price_per_unit'] * item['amount']
         total_cost += cost
-        print(f"[{item['name']}]: {item['amount_kg']} kg x {item['price_per_kg']} TL = {cost:.2f} TL")
+        print(f"{item['name']:<20} | {item['amount']:<10} | {item['price_per_unit']:<10} | {cost:>8.2f} TL")
     
-    print("-" * 40)
-    print(f"TOPLAM MALİYET: {total_cost:.2f} TL")
+    print("-" * 55)
+    print(f"{'TOPLAM REÇETE MALİYETİ':<43} | {total_cost:>8.2f} TL")
+    print("="*50)
     
-    # AI Optimizasyon Önerisi (Mockup)
-    if total_cost > 100:
-        print("\n[AI Önerisi]: Maliyet hedefinizin üzerinde. Yerel tedarikçilere yönelmeyi veya porsiyon boyutunu optimize etmeyi düşünün.")
+    # Stratejik Optimizasyon Önerisi
+    if total_cost > 150:
+        print("\n[!] KRİTİK UYARI: Hedef maliyet eşiği aşıldı.")
+        print("💡 Öneri: 'src/ingredient_substitutor.py' kullanarak daha uygun fiyatlı muadillere bakın.")
+    elif 50 < total_cost <= 150:
+        print("\n[i] BİLGİ: Maliyet dengeli. Yerel mevsimsel ürünlerle marjı %5 artırabilirsiniz.")
+    else:
+        print("\n[✓] ANALİZ: Düşük maliyetli, yüksek karlı reçete.")
     
     return total_cost
 
 if __name__ == "__main__":
-    # Örnek Reçete: Ev Yapımı Makarna
+    # Örnek Reçete: Trüf Soslu El Yapımı Makarna
     sample_ingredients = [
-        {'name': 'Un (Tip 00)', 'price_per_kg': 45.0, 'amount_kg': 1.0},
-        {'name': 'Yumurta (Adet)', 'price_per_kg': 5.0, 'amount_kg': 10}, # 10 adet için basitleştirme
-        {'name': 'Zeytinyağı', 'price_per_kg': 350.0, 'amount_kg': 0.05}
+        {'name': 'Un (Tip 00)', 'price_per_unit': 45.0, 'amount': 1.0, 'unit': 'kg'},
+        {'name': 'Yumurta (Adet)', 'price_per_unit': 6.0, 'amount': 10, 'unit': 'adet'},
+        {'name': 'Zeytinyağı', 'price_per_unit': 350.0, 'amount': 0.05, 'unit': 'lt'},
+        {'name': 'Trüf Yağı', 'price_per_unit': 1200.0, 'amount': 0.01, 'unit': 'lt'}
     ]
     
-    # Not: Yumurta için kg bazlı fiyatlandırma yerine adet bazlı mantık eklenebilir. 
-    # Bu POC sürümüdür.
     calculate_recipe_cost(sample_ingredients)

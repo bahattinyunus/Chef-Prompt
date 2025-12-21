@@ -19,3 +19,9 @@ Geleneksel mutfaklarda atığın %30'u yanlış planlamadan kaynaklanır. AI mod
 1.  **Enerji Tasarrufu**: AI tabanlı fırın ve soğutma sistemleri yönetimi.
 2.  **Lokal Tedarik**: En yakın karbon ayak izine sahip tedarikçi analizi.
 3.  **Mevsimsellik**: AI ile dinamik mevsimsel menü rotasyonu.
+
+## 📋 Sıfır Atık Protokolleri
+*   **Hyper-Lokalizasyon**: 50km çapındaki tedarikçilerin AI ile anlık stok takibi.
+*   **Yaratıcı Yan Ürün Dönüşümü**: AI destekli fermente teknikleri ile "atık" malzemelerden umami bombaları yaratma.
+*   **Enerji Profilleme**: Mutfak ekipmanlarının kullanım saatlerini AI ile optimize ederek karbon ayak izini %20 azaltma.
+

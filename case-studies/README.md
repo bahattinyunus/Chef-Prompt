@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="../_ASSETS/casestudies_banner.png" alt="Case Studies Banner" width="100%">
+  <img src="../_ASSETS/case_studies_banner.png" alt="Case Studies Banner" width="100%">
 </div>
 
 # 📊 Case Studies (Vaka Analizleri)
@@ -14,4 +14,8 @@ AI'nın gerçek mutfak senaryolarındaki etkisi.
 ## 🥗 Senaryo 2: Hızlı Servis (QSR) Atık Azaltma
 **Sorun**: Günlük ortalama 15kg gıda israfı.
 **Çözüm**: Satış verileriyle entegre çalışan basit bir tahminleme algoritması.
-**Sonuç**: Yıllık maliyetlerde %12 tasarruf sağlandı.
+## 🛡️ Senaryo 3: Gıda Güvenliği ve Denetim AI
+**Sorun**: HACCP standartlarının takibindeki insan hatası.
+**Çözüm**: Mutfak kameraları ve AI görüntü işleme ile soğuk zincir ve hijyen takibi.
+**Sonuç**: Denetim başarı oranı %100'e çıktı, riskler minimize edildi.
+

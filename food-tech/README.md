@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="../_ASSETS/foodtech_banner.png" alt="Food-Tech Banner" width="100%">
+  <img src="../_ASSETS/food_tech_banner.png" alt="Food-Tech Banner" width="100%">
 </div>
 
 # 🧪 Food-Tech & AI Araçları
@@ -28,3 +28,7 @@ Yazılım kadar donanım da dijitalleşiyor:
 1.  **Akıllı Termometreler**: AI ile iç sıcaklık eğrisini tahmin edip tam zamanında uyarı veren sensörler.
 2.  **Otomatik Tartım Sistemleri**: Atık kutularına entegre edilen ve atılan malzemenin türünü/ağırlığını AI kamera ile saptayan sistemler (ör: Winnow).
 3.  **Hassas Robotik Kollar**: Tekrarlayan görevler (garnitür yerleştirme, sos damlatma) için AI destekli vizyon sistemleri.
+
+## 🧬 Moleküler Simülasyon
+AI, moleküler düzeyde malzeme etkileşimlerini simüle ederek yeni doku kombinasyonları keşfetmenize yardımcı olur. Örneğin, bitki bazlı proteinlerin ısı altındaki davranışını tahmin ederek "mükemmel doku"yu oluşturmak artık matematiksel bir süreçtir.
+
