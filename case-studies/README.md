@@ -34,3 +34,18 @@ AI'nın gerçek mutfak senaryolarındaki etkisi.
 **Çözüm**: Giyilebilir teknoloji verileri ve kullanıcı DNA profilleri ile entegre çalışan AI menü jeneratörü.
 **Sonuç**: Kişiye özel "precision nutrition" (hassas beslenme) tabağı %99 doğrulukla oluşturuldu; inflamatuar tepkiler %30 azaldı.
 
+## 🚚 Senaryo 7: Akıllı Lojistik & Talep Tahminleme
+**Sorun**: Mevsimsel dalgalanmalar nedeniyle taze deniz mahsullerinde %25 fire oranı.
+**Çözüm**: Hava durumu ve tarihsel satış verilerini kullanan AI lojistik modülü.
+**Sonuç**: Stok fire oranı %25'ten %2'ye düştü; yıllık bazda 1.2M TL tasarruf sağlandı.
+
+## 🌍 Senaryo 8: Global Menü Adaptasyonu
+**Sorun**: Bir restoran zincirinin 15 farklı ülkede yerel damak tadına uyum sağlama zorluğu.
+**Çözüm**: "Cultural Flavor Map" AI aracı ile ana tariflerin yerel malzemelerle yeniden kalibre edilmesi.
+**Sonuç**: Global standart korunurken, yerel müşteri memnuniyeti puanları %40 arttı.
+
+## 🧠 Senaryo 9: Neuro-Gastronomi (Ses-Tat Etkileşimi)
+**Sorun**: Şeker oranının düşürülmesi planlanan bir tatlıda "tatlılık" algısının azalması riski.
+**Çözüm**: Yemeğin yanında çalınan yüksek frekanslı ses armonileriyle beyindeki tatlılık algısını %15 artıran AI-Ses tasarımı.
+**Sonuç**: Şeker oranı %20 azaldığı halde tat panellerinde aynı lezzet eşiği korundu.
+

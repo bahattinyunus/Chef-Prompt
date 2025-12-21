@@ -46,7 +46,7 @@ Bu bölüm, mutfakta yaratıcılığı ve verimliliği artırmak için özel ola
 
 ---
 
-## 🎭 Çok Duyulu (Multisensory) Deneyim Tasarımı (NEW)
+## 🎭 Çok Duyulu (Multisensory) Deneyim Tasarımı
 
 ### 1. Görsel & İşitsel Senkronizasyon
 > "Deniz mahsulleri temalı bir tadım menüsü için 'okyanus' hissini pekiştirecek bir tabaklama tasarımı yap. Tabağa QR kod ile entegre edilecek 30 saniyelik bir ortam sesi (soundscape) önerisi ekle. Görsel ve işitsel uyaranlar lezzet algısını nasıl değiştirecek analiz et."
@@ -54,3 +54,12 @@ Bu bölüm, mutfakta yaratıcılığı ve verimliliği artırmak için özel ola
 ### 2. Olfaktif (Koku) Tasarımı
 > "Yemek masaya geldiğinde salınacak aromatik bir duman tasarımı yap. Kurutulmuş limon otu ve biberiye dumanının, ana malzemedeki [Malzeme] asiditesini nasıl vurgulayacağını bilimsel olarak açıkla. Uygulama aşamalarını yaz."
 
+---
+
+## 🤖 Interaktif AI-Şef Diyalogları (NEW)
+
+### 1. Kreatif Sparring Partner Protokolü
+> "Seninle bir menü üzerinde beyin fırtınası yapacağız. Ben sana bir ana malzeme vereceğim, sen bana o malzeme ile yapılmış 3 zıt (kontrast) teknik öner. Ben birini seçtiğimde, o tekniğe uygun aromatik profilleri eşleştireceğiz. İlk malzeme: [Malzeme]"
+
+### 2. Doku Mühendisliği (Texture Engineering)
+> "Bir [Malzeme] komponentini 'akışkan merkezli, kıtır kabuklu' bir yapıya dönüştürmek için gereken moleküler adımları ve hidrokolloid (ör: agar-agar, kalsiyum laktat) oranlarını hesapla. Hangi sıcaklıkta yapının bozulacağını belirt."

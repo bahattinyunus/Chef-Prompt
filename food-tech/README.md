@@ -21,14 +21,29 @@ Geleceğin mutfağında sadece bıçaklar değil, algoritmalar da konuşuyor. İ
 - [Edamam API](https://developer.edamam.com/): Besin analizi ve diyet filtreleme.
 - [OpenAI API](https://openai.com/api/): Kendi mutfak botunuzu oluşturmak için.
 
-## 🤖 Mutfakta AI Hardware (Donanım)
+## 🔋 AI Model Seçim Matrisi (Selection Matrix)
 
-Yazılım kadar donanım da dijitalleşiyor:
+Hangi görev için hangi yapay zeka türünü kullanmalısınız?
 
-1.  **Akıllı Termometreler**: AI ile iç sıcaklık eğrisini tahmin edip tam zamanında uyarı veren sensörler.
-2.  **Otomatik Tartım Sistemleri**: Atık kutularına entegre edilen ve atılan malzemenin türünü/ağırlığını AI kamera ile saptayan sistemler (ör: Winnow).
-3.  **Hassas Robotik Kollar**: Tekrarlayan görevler (garnitür yerleştirme, sos damlatma) için AI destekli vizyon sistemleri.
+| Görev | AI Türü | Örnek Uygulama |
+| :--- | :--- | :--- |
+| **Yaratıcı Yazım** | LLM (Large Language Model) | Reçete inovasyonu, menü hikayeleştirme. |
+| **Görsel Denetim** | Computer Vision (CV) | Tabaklama standart kontrolü, atık analizi. |
+| **Tahminleme** | Predictive Analytics | Stok seviyesi ve satış projeksiyonu. |
+| **Kimyasal Eşleşme** | Molecular AI | Aroma bileşenleri ve tat sinerjisi haritalama. |
+
+---
+
+## 🏛️ Akıllı Donanım Entegrasyonu (Hardware)
+
+Geleceğin mutfağı, fiziksel ve dijitalin kusursuz birleşimidir.
+
+### 🍱 Desteklenen Ekipmanlar & Protokoller:
+- **Smart Ovens (IoT)**: Rasyonel SelfCookingCenter API entegrasyonu için JSON tabanlı reçete aktarımı.
+- **AI-Dashcams**: Mutfak hattındaki iş akışını izleyen ve darboğazları tespit eden görsel analiz sistemleri.
+- **Digital Scales**: Stok seviyelerini anlık olarak `src/inventory_predictor.py` modülüne aktaran tartı sistemleri.
+- **Otomatik Tartım Sistemleri**: Atık kutularına entegre edilen ve atılan malzemenin türünü/ağırlığını AI kamera ile saptayan sistemler (ör: Winnow).
+- **Hassas Robotik Kollar**: Tekrarlayan görevler (garnitür yerleştirme, sos damlatma) için AI destekli vizyon sistemleri.
 
 ## 🧬 Moleküler Simülasyon
 AI, moleküler düzeyde malzeme etkileşimlerini simüle ederek yeni doku kombinasyonları keşfetmenize yardımcı olur. Örneğin, bitki bazlı proteinlerin ısı altındaki davranışını tahmin ederek "mükemmel doku"yu oluşturmak artık matematiksel bir süreçtir.
-
