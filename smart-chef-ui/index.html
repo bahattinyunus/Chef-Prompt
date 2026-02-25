@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Chef AI Interface</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">🔪</span>
+                <h2>Chef-Prompt</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li class="active"><span>✨</span> AI Assistant</li>
+                    <li><span>📚</span> Prompt Library</li>
+                    <li><span>🧪</span> Food-Tech Labs</li>
+                    <li><span>♻️</span> Sustainability</li>
+                    <li><span>📊</span> Analytics</li>
+                </ul>
+            </nav>
+            <div class="user-profile">
+                <div class="avatar">👨‍🍳</div>
+                <span>Chef Account</span>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="topbar">
+                <h1>Smart Chef Assistant</h1>
+                <div class="theme-toggle">🌙 Mod</div>
+            </header>
+
+            <!-- Chat Interface -->
+            <section class="chat-interface">
+                <!-- Chat History -->
+                <div class="chat-history" id="chat-history">
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            Welcome to the Chef-Prompt AI. How can I assist your culinary creativity today? You can ask me about flavor pairings, recipe optimization, or zero-waste strategies.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Input Area -->
+                <div class="input-area">
+                    <div class="input-wrapper">
+                        <textarea id="prompt-input" placeholder="E.g., Design a molecular gastronomy dessert using strawberries and balsamic vinegar..."></textarea>
+                        <button id="send-btn" class="send-button">
+                            <span>🚀</span> Generate
+                        </button>
+                    </div>
+                    <div class="quick-chips">
+                        <span class="chip">Flavor Pairing</span>
+                        <span class="chip">Cost Optimization</span>
+                        <span class="chip">Zero-Waste</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

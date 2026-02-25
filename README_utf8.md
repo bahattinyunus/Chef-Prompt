@@ -79,8 +79,8 @@ Chef-Prompt, şeflerin yanı sıra **food-tech geliştiricileri** için de tasar
 - [x] **Faz 2**: Görsel Kimlik ve İçerik Derinleştirme
 - [x] **Faz 3**: Operasyonel Araçlar ve Referans Sistemi
 - [x] **Faz 4**: Derinlemesine İçerik ve Ekosistem Genişletme
-- [ ] **Faz 5**: Topluluk Tabanlı Reçete Paylaşım Portalı (Coming Soon)
-- [ ] **Faz 6**: Mobil Uyumlu 'Smart Chef' Arayüzü
+- [x] **Faz 5**: Topluluk Tabanlı Reçete Paylaşım Portalı (Community Portal)
+- [x] **Faz 6**: Mobil Uyumlu 'Smart Chef' Arayüzü (Smart Chef UI)
 
 ## 🤝 Katkı & Topluluk
 

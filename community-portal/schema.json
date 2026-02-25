@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ChefPromptSubmission",
+  "description": "A schema for submitting custom AI gastronomy prompts to the community portal.",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "The title of the prompt template."
+    },
+    "author": {
+      "type": "string",
+      "description": "The name or handle of the author."
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Fusion",
+        "Molecular",
+        "Sustainability",
+        "Cost-Optimization",
+        "Plating",
+        "Other"
+      ],
+      "description": "The primary category of the prompt."
+    },
+    "promptText": {
+      "type": "string",
+      "description": "The actual text of the prompt."
+    },
+    "variables": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "A list of variables used in the prompt (e.g., [PROTEIN], [TECHNIQUE])."
+    },
+    "exampleOutput": {
+      "type": "string",
+      "description": "An example of the AI's response using this prompt."
+    }
+  },
+  "required": [
+    "title",
+    "category",
+    "promptText"
+  ]
+}
